@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gold-500 hover:bg-gold-600 text-black font-poppins font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 hover:shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply border border-silver-400 hover:border-gold-500 text-silver-300 hover:text-gold-400 font-poppins font-medium py-3 px-6 rounded-lg transition-all duration-300 hover:shadow-lg;
+  }
+  
+  .section-title {
+    @apply text-4xl md:text-5xl font-poppins font-bold text-silver-300 text-center mb-4;
+  }
+  
+  .section-subtitle {
+    @apply text-xl text-silver-400 text-center max-w-2xl mx-auto mb-12;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 transform hover:scale-105 hover:shadow-2xl;
+  }
+}
